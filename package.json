@@ -134,7 +134,7 @@
         "postcss-import": "^17.0.1",
         "postcss-pxtorem": "^6.1.0",
         "prettier": "3.10.2",
-        "rimraf": "^6.1.4",
+        "rimraf": "^6.1.6",
         "symbol-address-book": "^1.0.1",
         "symbol-hd-wallets": "0.14.2",
         "symbol-openapi-typescript-fetch-client": "^1.0.0",
